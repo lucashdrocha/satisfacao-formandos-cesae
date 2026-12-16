@@ -1,0 +1,5 @@
+pandas
+numpy
+transformers
+torch
+scikit-learn  # só para --validar
