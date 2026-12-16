@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Saídas geradas pelo script
+output/
+saida_v4/
+cache_nlptown.csv
+
+# Power BI / Office
+*.pbix.bak
+~$*
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
