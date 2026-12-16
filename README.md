@@ -47,10 +47,27 @@ O script [`src/analise_sentimento.py`](src/analise_sentimento.py):
 
 Seis páginas: **Visão geral e participação**, **Avaliações (síntese e detalhe)**, **Resultados académicos (relações e grupos)** e **Comentários e sentimento**.
 
-<!-- Acrescentar capturas de ecrã do dashboard em images/ e descomentar:
-![Visão geral](images/01_visao_geral.png)
+![Visão geral e participação](images/01_visao_geral.png)
+
+<details>
+<summary>Ver as restantes páginas</summary>
+
+**Avaliações: síntese**
+![Avaliações: síntese](images/02_avaliacoes_sintese.png)
+
+**Avaliações: análise detalhada**
+![Avaliações: análise detalhada](images/03_avaliacoes_detalhe.png)
+
+**Resultados académicos: relações**
+![Resultados académicos: relações](images/04_resultados_relacoes.png)
+
+**Resultados académicos: por grupo**
+![Resultados académicos: por grupo](images/05_resultados_grupos.png)
+
+**Comentários e sentimento**
 ![Comentários e sentimento](images/06_comentarios_sentimento.png)
--->
+
+</details>
 
 ## Principais resultados
 
@@ -75,6 +92,7 @@ O sentimento é uma previsão de um modelo, não validada com anotação humana:
 │   └── CESAE_Analise_Sentimento.pbix
 ├── docs/
 │   └── analise_dashboard_marketing_digital.pdf
+├── images/                        # capturas das 6 páginas do dashboard
 └── requirements.txt
 ```
 
